@@ -128,10 +128,10 @@ be accepted.
 
 ```sh
 # Quick install — fetches the suite, then runs the installer (bash/zsh/fish)
-curl -fsSL https://raw.githubusercontent.com/XephyLon/immaterial-impulse/main/get.sh -o /tmp/imi-get.sh && bash /tmp/imi-get.sh
+curl -fsSL https://raw.githubusercontent.com/Pratech1015/immaterial-impulse/main/get.sh -o /tmp/imi-get.sh && bash /tmp/imi-get.sh
 
 # Or clone and run it yourself
-git clone https://github.com/XephyLon/immaterial-impulse.git
+git clone https://github.com/Pratech1015/immaterial-impulse.git
 cd immaterial-impulse
 ./setup
 ```
